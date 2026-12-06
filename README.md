@@ -9,7 +9,6 @@ This is the repository containing sensical SCCL website. The website is built us
 - [Sensical Design](https://github.com/sensical-coop/design)
 
 ## Installation
-
 The installation steps are adapted from the [_zerostatic_ README](https://github.com/zerostaticthemes/hugo-hero-theme).
 
 
@@ -19,7 +18,7 @@ To use this theme you will first need to have Hugo installed. Please follow the 
 
 > [!WARNING]
 > Check your Hugo version - **Hugo Extended** is required.
-> This theme uses [Hugo Pipes](https://gohugo.io/hugo-pipes/scss-sass/) to compile SCSS and minify assets To check your version of Hugo, run  `hugo version` and make sure you see __/extended__ after the version number.
+> This theme uses [Hugo Pipes](https://gohugo.io/hugo-pipes/scss-sass/) to compile SCSS and minify assets. To check your version of Hugo, run  `hugo version` and make sure you see __/extended__ after the version number.
 
 ### 2. Clone the repository
 
