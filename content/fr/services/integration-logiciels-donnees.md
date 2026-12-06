@@ -1,7 +1,7 @@
 ---
 title: 'Intégration de logiciels et de données'
 seoTitle: "Intégration de logiciels et de données : MQTT, API | Sensical"
-description: "Nous relions appareils, logiciels et plateformes de données via MQTT, API, décodage de protocoles et formats ouverts, sans étape manuelle."
+description: "Nous relions appareils, logiciels et plateformes de données via des protocoles interopérables et des formats ouverts, pour que les données arrivent aux bons outils."
 draft: false
 featured: true
 weight: 7
@@ -11,7 +11,7 @@ section_title: 'Services'
 translationKey: softwareintegration
 labels:
 - "Intégration"
-- "MQTT"
+- "Interopérabilité"
 - "API"
 related_pages:
 - flux-donnees-iot
@@ -19,24 +19,24 @@ related_pages:
 - integration-capteurs-environnementaux
 ---
 
-Les données restent rarement là où elles sont produites. Un capteur, un appareil ou un système d'essai les crée, un broker ou une base de données les transporte et les stocke, et une autre application les analyse ou agit en conséquence. Nous {{< accent >}}connectons ces systèmes pour que les données circulent de manière fiable, dans le bon format et sans étape manuelle{{< /accent >}}, et nous concevons chaque intégration autour des personnes qui s'appuieront dessus.
+Les données restent rarement là où elles sont produites, et rarement inchangées. Un capteur, un appareil ou un système d'essai produit des données, un pipeline de données les achemine jusqu'à une base de données, et d'autres applications les analysent ou les représentent. Nous {{< accent >}}concevons et mettons en œuvre des pipelines de données fiables et automatisés, avec des formats interopérables chaque fois que possible{{< /accent >}}, au service d'infrastructures de données complexes.
 
 {{< alert type="bg-sensical" >}}
 
 ### Le problème
 
-Sur le papier, la plupart des systèmes savent échanger des données : il existe une API, un export, un broker de messages. En pratique, des fichiers sont encore copiés à la main, le même message arrive deux fois par des chemins différents, les unités et les horodatages se perdent, et un changement de format en amont casse silencieusement tout ce qui se trouve en aval. Une intégration fragile ou malcommode est une intégration à laquelle personne ne fait confiance. Une bonne intégration part de l'usage qui sera fait des données, puis choisit le lien technique le plus simple qui le permet.
+Sur le papier, la plupart des systèmes savent échanger des données dans des formats lisibles par machine : il existe une API, un bouton d'export ou un broker de messages. En pratique, des fichiers sont encore copiés à la main, les API ne sont pas maintenues, et les rapports sont rigides et ne répondent pas aux besoins des utilisateurs.
 
 {{</alert>}}
 
-## Ce que nous intégrons
+## Notre travail
 
-+ **Brokers de messages et flux** : publication et abonnements MQTT, ponts entre brokers, suppression des messages en double, et traitement des flux qui achemine et transforme les messages dès leur arrivée.
-+ **Protocoles et encodages** : décodage du trafic binaire et chiffré des appareils, définitions Protocol Buffers, OSC et autres protocoles de contrôle, et conversion en mesures propres avec leurs unités et leurs horodatages.
-+ **Plateformes tierces** : livraison des données décodées vers la plateforme qu'une organisation utilise déjà, via MQTT ou une API REST, ou import de données depuis des brokers distants, plutôt que d'imposer un outil unique à tout le monde.
-+ **Bases de données et stockage** : bases de données de séries temporelles, PostgreSQL, archives Parquet sur un stockage compatible S3, et accès pour l'analyse via DuckDB ou un package Python.
-+ **Appareils et contrôle en temps réel** : de petits ponts qui placent contrôleurs, capteurs et machines sur un même bus de messages, pour pouvoir ajouter ou remplacer des appareils sans toucher au reste du système.
-+ **Données d'ingénierie** : fichiers de mesure et de simulation comme MDF4, HDF5, NetCDF, CSV et Excel, et les métadonnées qui les rendent exploitables plus tard.
+Sur plusieurs projets, nous avons géré des architectures de données complexes, notamment :
+
++ **Flux de données basés sur MQTT**
++ **Bases de données et stockage** : bases de données de séries temporelles, SQL et NoSQL, data lakes et stockage de grands volumes
++ **Appareils edge et contrôle en temps réel**
++ **Données d'ingénierie** : fichiers de mesure et de simulation comme MDF4, HDF5 et NetCDF
 
 {{< divider
     image="images/drawings/integration-drawing.svg"
@@ -44,32 +44,23 @@ Sur le papier, la plupart des systèmes savent échanger des données : il exis
     margin="40vw"
 >}}
 
-## Exemples tirés de nos projets
-
-+ [Mesh Things](/fr/projets/mesh-things/) reçoit le trafic MQTT chiffré des réseaux Meshtastic, le décode, élimine les doublons qui arrivent par plusieurs passerelles, stocke les mesures et les partage avec des plateformes tierces via MQTT, avec une API REST et un package Python pour l'analyse.
-+ Nos [contributions au firmware Meshtastic](/fr/projets/contributions-firmware-meshtastic/) définissent comment les nouvelles mesures de capteurs sont encodées dans le protocole Meshtastic, pour qu'elles circulent dans le réseau maillé, les applications et MQTT avec leurs unités.
-+ Dans [Famulus 4.0](/fr/projets/famulus-4-0/), une manette de jeu et un contrôleur MIDI publient des commandes sur un même bus MQTT, et un répartiteur unique pilote un robot via WebRTC.
-+ Dans [Azul Petróleo](/fr/projets/masques-azul-petroleo/), le logiciel lumière du spectacle pilote sans fil des masques lumineux et des LED de scène via des ponts OSC et sACN.
-
 ## Pour qui
 
-+ **Organisations dont les données traversent plusieurs systèmes** (appareils, brokers, bases de données, outils d'analyse) avant de devenir utiles.
-+ **Fabricants d'appareils et fournisseurs de plateformes** qui veulent que leur produit échange des données avec d'autres via des protocoles ouverts.
++ **Organisations dont les données traversent plusieurs systèmes** (appareils, brokers, bases de données, outils d'analyse) avant de pouvoir être utilisées.
++ **Fabricants d'appareils et fournisseurs de plateformes** qui veulent que leur produit échange des données avec d'autres via des protocoles standard, de préférence ouverts.
 + **Équipes qui construisent des systèmes interactifs et temps réel**, comme des installations, de la robotique ou de la technique de scène, où contrôleurs, appareils et logiciels doivent communiquer avec peu de latence.
 
 ## Ce que nous proposons
 
-+ Des concepts d'intégration : le flux de données, les formats et protocoles, les options techniques et une recommandation
-+ Des exigences, des schémas d'architecture et des estimations de charge
-+ Le développement de décodeurs, de ponts, de connecteurs, d'importateurs, d'exportateurs et d'API
-+ Des liaisons fiables : unités et horodatages préservés, doublons supprimés, et un comportement défini quand une liaison ou un système tombe en panne
-+ La documentation et la passation, pour que votre équipe puisse exploiter et faire évoluer l'intégration
++ Des exigences, des schémas d'architecture et des estimations de charge pour les flux de données, les formats et les protocoles, avec les options techniques et nos recommandations
++ La mise en œuvre de pipelines de données complets ou d'éléments indépendants (décodeurs, ponts, connecteurs, importateurs, exportateurs et API)
++ La documentation et la passation
 
 {{< alert type="border-sensical" >}}
 
-### D'abord les protocoles ouverts
+### Protocoles ouverts
 
-Nous privilégions les protocoles et formats ouverts et documentés, comme MQTT, Protocol Buffers, REST et Parquet, et nous publions nos propres outils en open source chaque fois que possible. Votre intégration ne doit pas vous enfermer chez un fournisseur, nous compris.
+Nous privilégions les protocoles et formats ouverts et documentés, et nous publions nos propres outils en open source chaque fois que possible. Nos intégrations ne doivent pas vous enfermer chez un fournisseur, nous compris.
 
 {{< /alert >}}
 

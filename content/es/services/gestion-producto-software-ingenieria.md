@@ -18,19 +18,19 @@ related_pages:
 - integracion-software-datos
 ---
 
-El software de ingeniería tiene una vida larga, y sus usuarios dependen de él cada día para obtener sus resultados. Gestionamos productos como estos: {{< accent >}}convertimos lo que piden los ingenieros en una hoja de ruta, especificaciones y versiones{{< /accent >}} que un equipo de desarrollo pueda entregar, sin romper aquello de lo que dependen los usuarios actuales.
+El software de ingeniería tiene una vida larga, y sus usuarios dependen de él cada día para gestionar resultados de ensayo, generar informes o validar decisiones de negocio. Gestionamos productos de ingeniería {{< accent >}}desde los requisitos de los usuarios hasta las hojas de ruta, las especificaciones y las versiones{{< /accent >}}, para que los equipos de desarrollo puedan entregar software fiable y compatible con las versiones anteriores.
 
 {{< alert type="bg-sensical" >}}
 
 ### El problema
 
-Una aplicación de ingeniería madura recibe muchas peticiones: un nuevo formato de datos, un cálculo exigido por una nueva normativa, una integración con un banco de ensayo, un informe específico para un cliente. Cada una tiene sentido por sí sola. La gestión de producto consiste en elegir entre ellas, especificarlas con claridad y convertirlas en versiones en las que los usuarios puedan confiar.
+Las aplicaciones de ingeniería maduras reciben peticiones muy diversas: un nuevo formato de datos, un cálculo exigido por una nueva normativa, una integración con un banco de ensayo, un informe específico para un cliente. Cada petición tiene sentido por sí sola. La _gestión de producto_ las prioriza, las especifica con claridad y las convierte en versiones fiables.
 
 {{</alert>}}
 
 ## Nuestra experiencia
 
-Desde hace varios años gestionamos la evolución de [UniPlot](/es/proyectos/uniplot/), una aplicación de análisis, visualización e informes de datos que utilizan ingenieros de ensayo y de simulación. El trabajo abarca todo el producto: hoja de ruta y requisitos, coordinación con los desarrolladores, versiones, add-ins para ámbitos específicos como el [cálculo de emisiones](/es/proyectos/calculo-emisiones/), licencias, documentación, formación y el material público del producto.
+Desde hace varios años gestionamos la evolución de [UniPlot](/es/proyectos/uniplot/), una aplicación de análisis, visualización e informes de datos que utilizan ingenieros de ensayo y de simulación. Como responsables de producto de UniPlot, nos encargamos de la hoja de ruta y los requisitos, la coordinación con los desarrolladores, las versiones, los add-ins para ámbitos específicos como el [cálculo de emisiones](/es/proyectos/calculo-emisiones/), las licencias, la documentación, la formación y el material público del producto.
 
 {{< divider
     image="images/drawings/roadmap-drawing.svg"
@@ -46,23 +46,23 @@ Desde hace varios años gestionamos la evolución de [UniPlot](/es/proyectos/uni
 
 ## Qué ofrecemos
 
-+ **Hoja de ruta y priorización**: recoger las peticiones de usuarios, soporte y ventas, y decidir qué entra en cada versión y por qué
-+ **Requisitos y especificaciones**: funcionalidades descritas con casos de uso, criterios de aceptación y datos de prueba, redactadas para que los desarrolladores puedan estimarlas y desarrollarlas
-+ **De peticiones puntuales a funcionalidades reutilizables**: decidir si la petición de un cliente corresponde al producto base, a un add-in, a un script o a un servicio, y convertir los desarrollos pagados por un cliente en algo que también aproveche al resto de usuarios
-+ **Estimaciones de esfuerzo y casos de negocio**: paquetes de trabajo, decisiones entre desarrollar o integrar, y los argumentos técnicos que respaldan una nueva capacidad
++ **Hoja de ruta y priorización**: recoger las peticiones de usuarios, soporte y ventas, y priorizarlas en cada ciclo de versiones
++ **Requisitos y especificaciones**: funcionalidades descritas con casos de uso, criterios de aceptación y datos de prueba, para que los desarrolladores puedan construirlas
++ **De peticiones puntuales a funcionalidades reutilizables**: decidir si la petición de un cliente corresponde al producto base, a un add-in, a un script o a un servicio, y convertir los desarrollos pagados en funcionalidades que aprovechen al conjunto de clientes
++ **Estimaciones de esfuerzo y casos de negocio**: paquetes de trabajo, decisiones entre desarrollar o integrar, y los argumentos técnicos que respaldan nuevas capacidades
 + **Coordinación del desarrollo**: backlog, análisis de incidencias, prototipos, validación técnica y preparación de versiones, con desarrolladores internos o externos
-+ **Modelos de licencia en el producto**: trasladar la forma en que se vende un producto (licencia perpetua, alquiler, licencias flotantes, add-ins) a un comportamiento del software y un despliegue que funcionen para usuarios y administradores
-+ **Coherencia del producto**: asegurarnos de que las condiciones de licencia, la documentación, las implicaciones de privacidad de funciones como las estadísticas de uso y el propio software dicen lo mismo
-+ **Material de lanzamiento**: notas de versión, documentación, formación, webinars, folletos y webs que explican el producto a los ingenieros
++ **Modelos de licencia en el producto**: trasladar la forma en que se comercializan los productos (licencia perpetua, alquiler, licencias flotantes, add-ins) al comportamiento del software y a los flujos de despliegue
++ **Coherencia del producto**: alinear las condiciones de licencia, la documentación y el software
++ **Material de lanzamiento**: notas de versión, documentación, formación, webinars, folletos y webs que presentan el producto
 
 {{< alert type="border-sensical" >}}
 
-### Lo que no somos
+### Limitaciones
 
-Coordinamos las restricciones técnicas, comerciales y legales para que el producto sea coherente, pero no somos abogados ni damos asesoramiento jurídico. Cuando una cuestión lo requiere, la preparamos para tu asesoría jurídica.
+Coordinamos las restricciones técnicas, comerciales y legales para que el producto sea coherente, pero no somos abogados ni damos asesoramiento jurídico.
 
 {{< /alert >}}
 
 ## Hablemos
 
-Cuéntanos sobre tu producto y tu backlog en [info@sensical.es](mailto:info@sensical.es). Si tu reto es convertir datos de sensores en resultados fiables, más que el propio software, consulta nuestro servicio de [flujos de datos de sensores e IoT](/es/servicios/flujos-datos-iot/).
+Cuéntanos sobre tu producto y tus necesidades en [info@sensical.es](mailto:info@sensical.es). Si tu reto es convertir datos de sensores en resultados fiables, más que el propio software, consulta nuestro servicio de [flujos de datos de sensores e IoT](/es/servicios/flujos-datos-iot/).

@@ -1,5 +1,5 @@
 ---
-title: "UniPlot: engineering data analysis software management"
+title: "UniPlot: product management for engineering data analysis software"
 seoTitle: "UniPlot: product management of engineering software | Sensical"
 description: "Product management, integrations and data workflows for UniPlot, a data analysis, plotting and reporting application for test and simulation engineers."
 draft: false
@@ -23,7 +23,7 @@ image: "/images/projects/uniplot/engine-map-en.png"
 heroImage: false
 ---
 
-[UniPlot](https://www.uniplot.com) is a Windows application for visualising, analysing and reporting engineering data. Test-bench and simulation engineers use Uniplot to load measurements from several file formats and databases, build 2D and 3D diagrams, compute new channels, and produce test reports in shareable and office formats such PDF, PowerPoint or Word. [Adrien Laveau](/about/#adrien-laveau), co-founder of Sensical, is responsible for the development of UniPlot and its ecosystem, from the roadmap to the product's documentation, as Product Manager for ENORISE, Uniplot's publisher.
+[UniPlot](https://www.uniplot.com) is a Windows application for visualising, analysing and reporting engineering data. Test-bench and simulation engineers use UniPlot to load measurements from several file formats and databases, build 2D and 3D diagrams, compute new channels, and produce test reports in shareable office formats such as PDF, PowerPoint or Word. [Adrien Laveau](/about/#adrien-laveau), co-founder of Sensical, is UniPlot's product manager for its publisher, ENORISE, and is responsible for the development of the product and its ecosystem, from the roadmap to the documentation.
 
 {{< carousel fit="contain" ratio="4/3" label="UniPlot" >}}
 ![Two diagrams of an engine efficiency map over engine speed and torque: a contour map with labelled isolines on the left and the same map as a coloured 3D surface on the right](/images/projects/uniplot/engine-map-en.png "An engine efficiency map as a contour plot and a 3D surface, created in UniPlot from synthetic data.")
@@ -31,13 +31,13 @@ heroImage: false
 ![Three stacked plots of a real driving emissions trip: vehicle speed, NOx emission rate, and distance-specific NOx compared with a limit](/images/projects/emission-computation/rde-trip-en.png "An emission evaluation built with UniPlot, synthetic data. See the emission computation project.")
 {{< /carousel >}}
 
-## Uniplot
+## UniPlot
 
-UniPlot has been developed over many years and is used in demanding fields: engine and powertrain testing, emissions, battery testing and simulation. Its users rely on calculations and report templates that have been refined for years, expecting compatibility on every release. At the same time, as new feature requests arrive: new data formats and bus protocols, changes in regulations for results computation, integrations with test systems and simulation tools, and customer-specific reports. {{<accent>}}Our effort allows Uniplot to keep a complex, long-lived product, evolving without breaking compatibity for engineers.{{</accent>}}
+UniPlot has been developed over many years and is used in demanding fields: engine and powertrain testing, emissions, battery testing and simulation. Its users rely on calculations and report templates refined over years, and expect every release to remain compatible with them. At the same time, new feature requests keep arriving: new data formats and bus protocols, regulatory changes in how results are computed, integrations with test systems and simulation tools, and customer-specific reports. {{<accent>}}Our work keeps a complex, long-lived product evolving without breaking compatibility for the engineers who use it.{{</accent>}}
 
 ## Our contribution
 
-+ **Development roadmap and software releases**: collecting users requests, consolidating inputs from support channels and partners, prioritising them on a development roadmap, and specifying features with acceptance criteria, preparing releases with the development team.
++ **Development roadmap and software releases**: collecting user requests, consolidating input from support channels and partners, prioritising them on a development roadmap, specifying features with acceptance criteria, and preparing releases with the development team.
 + **From custom requests to product features**: deciding which customer requests become core features, licensable add-ins or project scripts, and scoping them into work packages.
 + **Domain add-ins**: product ownership of add-ins for specific engineering tasks, such as the [emission computation](/projects/emission-computation/) add-in.
 + **Integrations**: concepts and requirements for connecting UniPlot to test automation systems, simulation software used as a data source, and ASAM ODS test-data databases, through launch, command-line and URL workflows, COM and reusable analysis sequences.

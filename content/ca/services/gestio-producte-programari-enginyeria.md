@@ -18,19 +18,19 @@ related_pages:
 - integracio-programari-dades
 ---
 
-El programari d'enginyeria té una vida llarga, i els seus usuaris en depenen cada dia per obtenir els seus resultats. Gestionem productes com aquests: {{< accent >}}convertim el que demanen els enginyers en un full de ruta, especificacions i versions{{< /accent >}} que un equip de desenvolupament pot lliurar, sense trencar allò de què depenen els usuaris actuals.
+El programari d'enginyeria té una vida llarga, i els seus usuaris en depenen cada dia per gestionar resultats d'assaig, generar informes o validar decisions de negoci. Gestionem productes d'enginyeria {{< accent >}}des dels requisits dels usuaris fins als fulls de ruta, les especificacions i les versions{{< /accent >}}, perquè els equips de desenvolupament puguin lliurar programari fiable i compatible amb les versions anteriors.
 
 {{< alert type="bg-sensical" >}}
 
 ### El problema
 
-Una aplicació d'enginyeria madura rep moltes peticions: un nou format de dades, un càlcul que exigeix una nova normativa, una integració amb un banc d'assaig, un informe per a un client concret. Cadascuna té sentit per si sola. La gestió de producte consisteix a triar entre elles, especificar-les amb claredat i convertir-les en versions en què els usuaris puguin confiar.
+Les aplicacions d'enginyeria madures reben peticions molt diverses: un nou format de dades, un càlcul que exigeix una nova normativa, una integració amb un banc d'assaig, un informe per a un client concret. Cada petició té sentit per si sola. La _gestió de producte_ les prioritza, les especifica amb claredat i les converteix en versions fiables.
 
 {{</alert>}}
 
 ## La nostra experiència
 
-Des de fa diversos anys gestionem l'evolució d'[UniPlot](/ca/projectes/uniplot/), una aplicació d'anàlisi, visualització i generació d'informes de dades que fan servir enginyers d'assaig i de simulació. La feina abasta tot el producte: full de ruta i requisits, coordinació amb els desenvolupadors, versions, complements per a àmbits específics com el [càlcul d'emissions](/ca/projectes/calcul-emissions/), llicències, documentació, formació i el material públic del producte.
+Des de fa diversos anys gestionem l'evolució d'[UniPlot](/ca/projectes/uniplot/), una aplicació d'anàlisi, visualització i generació d'informes de dades que fan servir enginyers d'assaig i de simulació. Com a responsables de producte d'UniPlot, ens encarreguem del full de ruta i els requisits, la coordinació amb els desenvolupadors, les versions, els complements per a àmbits específics com el [càlcul d'emissions](/ca/projectes/calcul-emissions/), les llicències, la documentació, la formació i el material públic del producte.
 
 {{< divider
     image="images/drawings/roadmap-drawing.svg"
@@ -46,23 +46,23 @@ Des de fa diversos anys gestionem l'evolució d'[UniPlot](/ca/projectes/uniplot/
 
 ## Què oferim
 
-+ **Full de ruta i priorització**: recollir les peticions d'usuaris, suport i vendes, i decidir què entra a cada versió i per què
-+ **Requisits i especificacions**: funcionalitats descrites amb casos d'ús, criteris d'acceptació i dades de prova, redactades perquè els desenvolupadors les puguin estimar i construir
-+ **De les peticions puntuals a les funcionalitats reutilitzables**: decidir si una petició d'un client va al producte base, a un complement, a un script o a un servei, i convertir els desenvolupaments a mida en alguna cosa que també aprofiti altres usuaris
-+ **Estimacions d'esforç i casos de negoci**: paquets de treball, decisions entre desenvolupar o integrar, i els arguments tècnics darrere d'una nova capacitat
++ **Full de ruta i priorització**: recollir les peticions d'usuaris, suport i vendes, i prioritzar-les en cada cicle de versions
++ **Requisits i especificacions**: funcionalitats descrites amb casos d'ús, criteris d'acceptació i dades de prova, perquè els desenvolupadors les puguin construir
++ **De les peticions puntuals a les funcionalitats reutilitzables**: decidir si una petició d'un client va al producte base, a un complement, a un script o a un servei, i convertir els desenvolupaments a mida en funcionalitats que aprofitin al conjunt de clients
++ **Estimacions d'esforç i casos de negoci**: paquets de treball, decisions entre desenvolupar o integrar, i els arguments tècnics darrere de noves capacitats
 + **Coordinació del desenvolupament**: _backlog_, investigació d'incidències, prototips, validació tècnica i preparació de versions, amb desenvolupadors interns o externs
-+ **Models de llicència al producte**: traduir com es ven un producte (perpètua, lloguer, flotant, complements) en un comportament del programari i un desplegament que funcionin per a usuaris i administradors
-+ **Coherència del producte**: assegurar que les condicions de llicència, la documentació, les implicacions de privadesa de funcionalitats com les estadístiques d'ús i el mateix programari diuen el mateix
-+ **Material de llançament**: notes de versió, documentació, formació, webinars, fullets i webs que expliquen el producte als enginyers
++ **Models de llicència al producte**: traduir com es comercialitzen els productes (perpètua, lloguer, flotant, complements) en el comportament del programari i en els fluxos de desplegament
++ **Coherència del producte**: alinear les condicions de llicència, la documentació i el programari
++ **Material de llançament**: notes de versió, documentació, formació, webinars, fullets i webs que presenten el producte
 
 {{< alert type="border-sensical" >}}
 
-### El que no som
+### Limitacions
 
-Coordinem les restriccions tècniques, comercials i legals perquè el producte sigui coherent, però no som advocats i no fem assessorament jurídic. Quan una qüestió ho requereix, la preparem per al teu assessor legal.
+Coordinem les restriccions tècniques, comercials i legals perquè el producte sigui coherent, però no som advocats i no fem assessorament jurídic.
 
 {{< /alert >}}
 
 ## Parlem-ne
 
-Explica'ns el teu producte i el teu _backlog_ a [info@sensical.es](mailto:info@sensical.es). Si el teu repte és convertir dades de sensors en resultats fiables més que no pas el programari en si, consulta el nostre servei de [fluxos de dades de sensors i IoT](/ca/serveis/fluxos-dades-iot/).
+Explica'ns el teu producte i les teves necessitats a [info@sensical.es](mailto:info@sensical.es). Si el teu repte és convertir dades de sensors en resultats fiables més que no pas el programari en si, consulta el nostre servei de [fluxos de dades de sensors i IoT](/ca/serveis/fluxos-dades-iot/).

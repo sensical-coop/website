@@ -18,19 +18,19 @@ related_pages:
 - software-data-integration
 ---
 
-Engineering software lives for a long time, and its users depend on it every day to manage test results, generate reports or validate business decisions. We manage engineering products {{< accent >}}from user requirements to roadmaps, specifications and releases{{< /accent >}} allowing development teams to deliver trustable, backward-compatible software.
+Engineering software lives for a long time, and its users depend on it every day to manage test results, generate reports or validate business decisions. We manage engineering products {{< accent >}}from user requirements to roadmaps, specifications and releases{{< /accent >}}, so that development teams can deliver reliable, backward-compatible software.
 
 {{< alert type="bg-sensical" >}}
 
 ### The problem
 
-Mature engineering applications receive a wide range of requests: a new data format, a calculation required by a new regulation, an integration with a test bench, a customer-specific report. Each feature makes sense on its own, while _product management_ priotises them, clearly specifying them, turning them into trustable releases.
+Mature engineering applications receive many different requests: a new data format, a calculation required by a new regulation, an integration with a test bench, a customer-specific report. Each request makes sense on its own. _Product management_ prioritises them, specifies them clearly and turns them into reliable releases.
 
 {{</alert>}}
 
 ## Our experience
 
-For several years we have managed the evolution of [UniPlot](/projects/uniplot/), a data analysis, visualisation and reporting application used by test and simulation engineers. Our reponsibility as Uniplot product manager entails the definition of product roadmap and requirements, coordination with developers, releases, add-ins for specific domains such as [emission computation](/projects/emission-computation/), licensing, documentation, training and the product's public material.
+For several years we have managed the evolution of [UniPlot](/projects/uniplot/), a data analysis, visualisation and reporting application used by test and simulation engineers. As UniPlot's product manager, we are responsible for the product roadmap and requirements, coordination with developers, releases, add-ins for specific domains such as [emission computation](/projects/emission-computation/), licensing, documentation, training and the product's public material.
 
 {{< divider
     image="images/drawings/roadmap-drawing.svg"
@@ -46,20 +46,20 @@ For several years we have managed the evolution of [UniPlot](/projects/uniplot/)
 
 ## Our offer
 
-+ **Roadmap and prioritisation**: collecting requests from users, support and sales, and prioritising each release cycle
-+ **Requirements and specifications**: features described with use cases, acceptance criteria and test data, allowing developers to build them
++ **Roadmap and prioritisation**: collecting requests from users, support and sales, and prioritising them for each release cycle
++ **Requirements and specifications**: features described with use cases, acceptance criteria and test data, so that developers can build them
 + **From one-off requests to reusable features**: deciding whether a customer request belongs in the core product, an add-in, a script or a service, and turning paid developments into features the broader customer base can benefit from
-+ **Effort estimates and business cases**: work packages, build-or-integrate decisions, and technical arguments behind new capabilities
++ **Effort estimates and business cases**: work packages, build-or-integrate decisions, and the technical arguments behind new capabilities
 + **Development coordination**: backlog, issue investigation, prototypes, technical validation and release preparation, working with in-house or external developers
 + **Licensing models in the product**: translating how products are marketed (perpetual, lease, floating, add-ins) into software behaviour and deployment workflows
-+ **Product consistency**: among licence terms, documentation, and the software
++ **Product consistency**: aligning licence terms, documentation and the software
 + **Launch material**: release notes, documentation, training, webinars, brochures and websites that showcase the product
 
 {{< alert type="border-sensical" >}}
 
 ### Limitations
 
-We coordinate technical, commercial and legal constraints, ensuring product consistency, but we are not lawyers and we do not give legal advice.
+We coordinate technical, commercial and legal constraints to keep the product consistent, but we are not lawyers and we do not give legal advice.
 
 {{< /alert >}}
 

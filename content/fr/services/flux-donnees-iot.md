@@ -1,7 +1,7 @@
 ---
 title: 'Chaînes de données capteurs et IoT'
-seoTitle: "Données capteurs et IoT : des mesures aux résultats | Sensical"
-description: "Des mesures brutes de capteurs à des résultats fiables : contrôles qualité, étalonnage, traitement et rapports, automatisés au lieu de tableurs fragiles."
+seoTitle: "Données capteurs et IoT : données et résultats de qualité | Sensical"
+description: "Des mesures brutes de capteurs à des résultats fiables : contrôles qualité, étalonnage, traitement et rapports dans des chaînes de données automatisées."
 draft: false
 featured: true
 weight: 6
@@ -19,27 +19,27 @@ related_pages:
 - co-creation
 ---
 
-Les capteurs et les objets connectés produisent désormais des données en continu : stations de qualité de l'air, sondes de sol et d'eau, compteurs d'énergie, machines et véhicules sur le terrain. Collecter ces données n'est que la première étape. Nous concevons {{< accent >}}ce qui se passe entre une mesure brute et un résultat auquel on peut se fier{{< /accent >}} : contrôles qualité, étalonnage, valeurs dérivées, alarmes et rapports, automatisés, documentés et maintenus par votre propre équipe.
+Les capteurs et les objets connectés produisent des données en continu : stations de qualité de l'air, sondes de sol et d'eau, compteurs d'énergie, machines et véhicules sur le terrain. Collecter ces données n'est, et ne doit être, que la première étape. Nous concevons {{< accent >}}des chaînes de données qui transforment les mesures brutes des capteurs en données prêtes pour l'analyse et en informations utiles à la décision{{< /accent >}}, avec contrôles qualité, étalonnage, valeurs dérivées, alarmes et rapports.
 
 {{< alert type="bg-sensical" >}}
 
 ### Le problème
 
-Presque tous les projets de capteurs savent afficher un graphique. Beaucoup moins savent dire jusqu'à quel point s'y fier. Les capteurs abordables dérivent, vieillissent et réagissent à l'humidité et à la température. Un étalonnage fait à l'installation est appliqué pendant des années, une correction vit dans le tableur d'une seule personne, et les lacunes et les valeurs figées sont moyennées en chiffres mensuels sans que personne ne s'en aperçoive. Quand un régulateur, un financeur ou le public demande comment un chiffre a été obtenu, personne ne peut répondre avec certitude.
+Presque tous les projets de capteurs savent afficher un graphique, mais beaucoup moins savent en indiquer l'incertitude et la qualité des données. Les capteurs bas coût comme haut de gamme dérivent avec le temps, vieillissent plus vite s'ils sont mal entretenus et, dans la plupart des cas, réagissent à l'humidité et à la température. Des étalonnages ponctuels réalisés en laboratoire sont souvent appliqués pendant des années, avec des corrections conservées dans des notebooks Jupyter ou des tableurs. Les lacunes et les valeurs figées sont moyennées en chiffres mensuels sans que les utilisateurs s'en aperçoivent. Quand un régulateur, un financeur ou le public demande comment un chiffre a été obtenu, personne ne peut répondre avec certitude.
 
 {{</alert>}}
 
-## Notre façon de travailler
+## Notre travail
 
-Nous partons de l'existant, pas d'une page blanche. Une nouvelle chaîne qui modifie, sans l'expliquer, des résultats sur lesquels on s'appuie déjà n'est pas une réussite.
+Nous construisons de façon itérative à partir des flux de données existants, sans perturber les procédures auxquelles on fait déjà confiance.
 
-1. **Suivre les données** : de l'appareil qui les produit, à travers le réseau et la plateforme, jusqu'au rapport ou à la décision qu'elles éclairent, et échanger avec les personnes qui les utilisent.
-2. **En faire l'inventaire** : appareils et formats de données, fréquences d'échantillonnage et horodatages, étalonnages, calculs, tableurs, scripts et rapports.
-3. **Identifier les risques** : étapes manuelles, formules dupliquées, mesures manquantes ou en double, dérive des capteurs, problèmes d'horloge et vérifications qui dépendent d'une seule personne.
-4. **Décider de ce qu'il faut conserver** : les calculs et les rapports existants sont souvent le fruit d'années de décisions.
-5. **Reconstruire la chaîne** : les contrôles qualité, l'étalonnage et les valeurs dérivées s'exécutent automatiquement à l'arrivée des données, et les rapports et tableaux de bord sont produits à partir des mêmes données validées.
-6. **La valider** : la nouvelle chaîne est exécutée sur des données historiques, et ses résultats sont comparés aux anciens.
-7. **La transmettre** : documentation, formation et déploiement progressif, pour que votre équipe puisse maintenir la chaîne elle-même.
+1. **Suivre les données** : de l'appareil qui produit chaque mesure, à travers le réseau et la plateforme de données, jusqu'au rapport ou à la décision qu'elles éclairent, et jusqu'aux personnes qui les utilisent.
+2. **Inventaire** : comprendre les appareils, les vocabulaires et formats de données, les fréquences d'échantillonnage, les étalonnages, les procédures de validation, les tableurs, les scripts et les rapports avant d'aller plus loin.
+3. **Identification des risques et KPI** : repérer les étapes manuelles, les processus obsolètes ou difficiles à gérer, les mesures manquantes ou en double, la dérive des capteurs et les vulnérabilités du processus, puis définir les KPI du processus et les résultats attendus.
+4. **S'appuyer sur les connaissances existantes** : les calculs et les rapports existants reflètent souvent des années de décisions.
+5. **Reconstruire ensemble** : définir avec votre équipe les nouveaux contrôles qualité, étalonnages et valeurs dérivées, automatiser le traitement des données autant que possible, et produire des rapports et tableaux de bord qui facilitent la vérification humaine.
+6. **Validation** : la nouvelle chaîne est exécutée sur des données historiques, et ses résultats sont confrontés aux procédures existantes.
+7. **Passation** : documentation, formation et déploiement progressif, pour que votre équipe s'approprie la chaîne.
 
 {{< divider
     image="images/drawings/workflow-drawing.svg"
@@ -49,30 +49,31 @@ Nous partons de l'existant, pas d'une page blanche. Une nouvelle chaîne qui mod
 
 ## Pour qui
 
-+ **Équipes de recherche et organismes publics** qui exploitent des réseaux de capteurs pour la qualité de l'air, l'environnement ou l'agriculture, et dont les données finissent encore dans des tableurs.
-+ **Exploitants de réseaux de mesure** qui communiquent ou publient des chiffres, à un régulateur, un financeur ou au public, et doivent montrer comment chacun a été obtenu.
-+ **Projets de science participative et projets citoyens** qui ont besoin de données fiables issues de capteurs abordables.
++ **Équipes de recherche et organismes publics** qui exploitent des réseaux de capteurs pour la qualité de l'air, l'environnement ou l'agriculture, et souhaitent améliorer leurs chaînes de données.
++ **Organisations aux processus vieillissants** qui dépendent encore de tableurs manuels.
++ **Réseaux de mesure** qui communiquent ou publient des chiffres, à un régulateur, un financeur ou au public, et doivent en démontrer la traçabilité.
++ **Projets de science participative et projets citoyens** qui ont besoin de données fiables issues de réseaux de capteurs bas coût.
 
 ## Ce que nous proposons
 
-+ L'analyse de la chaîne : une cartographie de la façon dont les données deviennent aujourd'hui des résultats, avec ses risques et son travail manuel
-+ Une chaîne cible et un plan par étapes pour y parvenir
-+ La qualité des données : contrôles de plausibilité, détection des lacunes, des valeurs figées et des dérives, avec alarmes
-+ L'étalonnage et les corrections : colocalisation avec des instruments de référence, modèles d'étalonnage et leur maintenance dans le temps
-+ Des valeurs dérivées et des indicateurs calculés automatiquement à l'arrivée des données
-+ Des rapports et tableaux de bord produits à partir des mêmes données validées, dans les formats dont vos utilisateurs ont besoin
-+ La validation par rapport aux résultats historiques, et un accompagnement pendant que l'ancienne et la nouvelle chaîne fonctionnent en parallèle
-+ La formation et la documentation
++ **Analyse de la chaîne** : analyse du cycle de vie des données, avec ses risques et ses goulets d'étranglement
++ **Une chaîne cible améliorée** et une feuille de route par étapes
++ **Qualité des données** : contrôles de plausibilité, détection des lacunes, des valeurs figées et des dérives
++ **Étalonnage et corrections** : colocalisation avec des instruments de référence, modèles d'étalonnage et leur maintenance dans le temps
++ **Valeurs dérivées et indicateurs** calculés automatiquement à l'arrivée des données
++ **Rapports et tableaux de bord** produits à partir de données validées, dans des formats interopérables
++ **Validation par rapport aux résultats historiques**, et accompagnement pendant la transition vers la nouvelle chaîne
++ **Formation et documentation**
 
 ## Connaissance du domaine
 
-Qualité de l'air (particules, gaz, CO2), mesures environnementales et agricoles, mesure des émissions et sa réglementation (voir notre projet de [calcul des émissions](/fr/projets/calcul-emissions/)), séries temporelles, réseaux maillés LoRa avec [Mesh Things](/fr/projets/mesh-things/), et formats de données comme CSV, JSON, Parquet, NetCDF et Excel.
+Notre expérience couvre la qualité de l'air (particules, gaz, CO2), les mesures environnementales et agricoles, et la mesure des émissions des véhicules et sa réglementation (voir notre projet de [calcul des émissions](/fr/projets/calcul-emissions/)). Nous travaillons avec de longues séries temporelles, différents types de bases de données, des réseaux maillés LoRa (voir notre projet [Mesh Things](/fr/projets/mesh-things/)) et des formats de données interopérables comme CSV, JSON, Parquet, NetCDF et Excel.
 
 {{< alert type="border-sensical" >}}
 
-### Votre équipe garde la main
+### Autonomie
 
-La chaîne appartient aux personnes qui l'utilisent. Nous la construisons avec elles, en utilisant autant que possible les outils dont elles disposent déjà, pour qu'elles puissent modifier un seuil, un étalonnage ou un rapport sans faire appel à nous. C'est la même approche que dans notre travail de [co-création](/fr/services/co-creation/).
+La chaîne appartient aux personnes qui l'utilisent. Nous la [co-créons](/fr/services/co-creation/) avec elles, en utilisant autant que possible les outils dont elles disposent déjà, pour qu'elles puissent modifier un seuil, un étalonnage ou un rapport par elles-mêmes, sans faire appel à nous.
 
 {{< /alert >}}
 

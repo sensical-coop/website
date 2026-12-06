@@ -1,6 +1,6 @@
 ---
 title: 'Sensor and IoT data workflows'
-seoTitle: "Sensor and IoT data workflows: ensuring high-quality readings and results | Sensical"
+seoTitle: "Sensor and IoT data workflows: quality data and results | Sensical"
 description: "From raw sensor readings to results you can trust: quality checks, calibration, processing and reports in automated workflows."
 draft: false
 featured: true
@@ -19,27 +19,27 @@ related_pages:
 - co-creation
 ---
 
-Sensors and connected devices constantly produce data: air quality stations, soil and water probes, energy meters, machines and vehicles in the field. Collecting that data is, and should be, only the first step. We design {{< accent >}}data workflows converting raw sensor data into analysis-ready data and decission-ready information{{< /accent >}} by implementing quality checks, calibration, derived values, alarms and reports.
+Sensors and connected devices constantly produce data: air quality stations, soil and water probes, energy meters, machines and vehicles in the field. Collecting that data is, and should be, only the first step. We design {{< accent >}}data workflows that turn raw sensor data into analysis-ready data and decision-ready information{{< /accent >}}, with quality checks, calibration, derived values, alarms and reports.
 
 {{< alert type="bg-sensical" >}}
 
 ### The problem
 
-Most sensor projects can show a graph, but far fewer can speak about its uncertainty and its data quality. Both low-cost and expensive sensors drift over time, can age if not well-maintained and react to humidity and temperature in most cases. One-time calibrations made in laboratory conditions are often times applied for years, with corrections living in Jupyter Notebooks or spreadsheets. Gaps and flat lines are averaged into monthly figures without users noticing. When a regulator, a funder or the general public asks how a number was obtained, nobody can answer with confidence.
+Most sensor projects can show a graph, but far fewer can state its uncertainty and data quality. Both low-cost and high-end sensors drift over time, age faster when poorly maintained and, in most cases, react to humidity and temperature. One-time calibrations made in laboratory conditions are often applied for years, with corrections kept in Jupyter notebooks or spreadsheets. Gaps and flat lines are averaged into monthly figures without users noticing. When a regulator, a funder or the general public asks how a number was obtained, nobody can answer with confidence.
 
 {{</alert>}}
 
 ## Our work
 
-We iteratively build from existing data flows, avoiding disruption on already-trusted procedures.
+We build iteratively on existing data flows, without disrupting procedures that people already trust.
 
-1. **Follow the data**: from the device that generates every data point, through the network and the data platform, to the report or the decision it supports, and of course, the final users.
-2. **Inventory**: devices, data vocabularies and data formats, sampling rates, calibrations, validation procedures, spreadsheets, scripts and reports need to be understood before proceeding.
-3. **Risk identification and KPIs**: identify manual steps, outdated or unmanagable processes, missing or repeated readings, sensor drift, and process vulnerabilities. Define process KPIs and expected outcomes.
-4. **Valorise existing knowledge**: existing calculations and reports often reflect years of decisions.
-5. **Rebuild it, together**: collectively define new data quality checks, calibration and derived values, prioritising automatic data processing, generating reports and dashboards to facilitate human verification.
-6. **Validation**: new workflow runs are validated on historical data, and its results are cross-checked with existing procedures in place.
-7. **Hand-over**: documentation, training and staged rollout, to enable ownership by the team.
+1. **Follow the data**: from the device that generates each data point, through the network and the data platform, to the report or decision it supports, and to the people who use it.
+2. **Inventory**: understand devices, data vocabularies and formats, sampling rates, calibrations, validation procedures, spreadsheets, scripts and reports before going further.
+3. **Risk identification and KPIs**: identify manual steps, outdated or unmanageable processes, missing or repeated readings, sensor drift and process vulnerabilities, then define process KPIs and expected outcomes.
+4. **Build on existing knowledge**: existing calculations and reports often reflect years of decisions.
+5. **Rebuild it, together**: define new quality checks, calibrations and derived values with your team, automate data processing where possible, and generate reports and dashboards that make human verification easy.
+6. **Validation**: the new workflow runs on historical data, and its results are cross-checked against the existing procedures.
+7. **Handover**: documentation, training and a staged rollout, so that your team owns the workflow.
 
 {{< divider
     image="images/drawings/workflow-drawing.svg"
@@ -49,8 +49,8 @@ We iteratively build from existing data flows, avoiding disruption on already-tr
 
 ## Who it is for
 
-+ **Research teams and public bodies** running sensor networks for air quality, the environment or agriculture, seeking to improve their data workflows.
-+ **Outdated workflows** where "spreadsheets are hi-tech".
++ **Research teams and public bodies** running sensor networks for air quality, the environment or agriculture, and seeking to improve their data workflows.
++ **Organisations with outdated workflows** that still depend on manual spreadsheets.
 + **Monitoring networks** that report or publish figures, to a regulator, a funder or the public, and need to prove traceability.
 + **Citizen science and community projects** that need trustworthy data from low-cost sensor networks.
 
@@ -62,18 +62,18 @@ We iteratively build from existing data flows, avoiding disruption on already-tr
 + **Calibration and corrections**: co-location with reference instruments, calibration models and maintenance over time
 + **Derived values and indicators** computed automatically as the data arrives
 + **Reports and dashboards** produced from validated data, using interoperable formats
-+ **Validation against historical results**, with additional support in the workflow transition
++ **Validation against historical results**, with support during the transition to the new workflow
 + **Training and documentation**
 
 ## Domain knowledge
 
-Our experience spans a wide range of fields of application for various data workflows, including air quality (PM, gases, CO2), environmental and agricultural sensing, vehicle emission measurement and its regulations (see our [emission computation](/projects/emission-computation/) project). We have experience with various data formats for long time-series data, a wide variety of databases (see our LoRa mesh networks with [Mesh Things](/projects/mesh-things/) project), and interoperable data formats such as CSV, JSON, Parquet, NetCDF and Excel.
+Our experience covers air quality (PM, gases, CO2), environmental and agricultural sensing, and vehicle emission measurement and its regulations (see our [emission computation](/projects/emission-computation/) project). We work with long time series, different types of databases, LoRa mesh networks (see our [Mesh Things](/projects/mesh-things/) project) and interoperable data formats such as CSV, JSON, Parquet, NetCDF and Excel.
 
 {{< alert type="border-sensical" >}}
 
 ### Ownership
 
-The workflow belongs to the people who use it. We [co-create](/services/co-creation/) it with them, using the tools they already have where possible, to ensure ownership and autonomy or, in other words, so that they can change a threshold, a calibration or a report without calling us.
+The workflow belongs to the people who use it. We [co-create](/services/co-creation/) it with them, using the tools they already have where possible, so that they can change a threshold, a calibration or a report on their own, without calling us.
 
 {{< /alert >}}
 
