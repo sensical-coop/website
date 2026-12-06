@@ -1,13 +1,13 @@
 ---
-title: "Emission computation: from legislation to validated results"
+title: "Vehicle emission computation and test results validation"
 seoTitle: "Emission computation and RDE evaluation software | Sensical"
-description: "Regulatory emission and Real Driving Emissions evaluation: legislation analysis, sensor data checks, corrections and reports, in an add-in for UniPlot."
+description: "Regulatory emission and Real Driving Emissions evaluation: legislation analysis, sensor data checks, corrections and reports, in an add-in for UniPlot software."
 draft: false
 featured: true
 weight: 7
 translationKey: emissioncomputation
 heroHeading: "Emission computation"
-heroSubHeading: "From the legislation text to validated emission results"
+heroSubHeading: "Legislation-based validated emission results"
 client: "ENORISE (UniPlot add-in)"
 year: "2020–2026"
 services:
@@ -25,7 +25,7 @@ image: "/images/projects/emission-computation/rde-trip-en.png"
 heroImage: false
 ---
 
-Vehicles and engines must prove that their emissions stay within legal limits, on the test bench and on the road. The result depends on gas analysers, flow meters and other sensors, and on a long chain of calculations that is defined, in detail, by the regulation. We designed, and lead the product development of, an add-in for [UniPlot](/projects/uniplot/) that turns this chain into a repeatable evaluation: {{< accent >}}from the legislation text to checked data, corrected emissions and the official report{{< /accent >}}.
+Vehicles and engines must prove that their emissions stay within legal limits, on the test bench and on the road. The result depends on gas analysers, flow meters and other sensors, and on a long chain of calculations that is defined, in detail, by regulatory requirements. We designed, and lead the product development of, an add-in for [UniPlot](/projects/uniplot/) that turns this analysis chain into a repeatable evaluation workflow: {{< accent >}}from the legislative text to checked data, corrected emissions and the official report{{< /accent >}}.
 
 {{< carousel fit="contain" ratio="4/3" label="Emission computation" >}}
 ![Three stacked plots of a real driving emissions trip: vehicle speed through urban, rural and motorway phases, the NOx emission rate, and the distance-specific NOx falling below a dashed limit line](/images/projects/emission-computation/rde-trip-en.png "A real driving emissions trip: speed, NOx emission rate and distance-specific NOx against a limit. Synthetic data.")
@@ -34,37 +34,37 @@ Vehicles and engines must prove that their emissions stay within legal limits, o
 
 ## The challenge
 
-Emission regulations are long, precise and different from one region to the next, and they change. The European Real Driving Emissions rules, their evolution towards Euro 7, US EPA procedures and the Chinese regulations each define which signals are measured, how they are aligned and corrected, when a test is valid, and how the final figure is calculated. Test teams often implement these rules in spreadsheets, one test type at a time. {{<accent>}}The result has to be traceable, the same for every test, and quick to update when the regulation changes.{{</accent>}}
+Vehicle emission regulations are complex and continuously evolving procedures, with different degrees of complexity depending on the market. The European Real Driving Emissions rules, their evolution towards Euro 7, US EPA procedures, and the Chinese regulations each define several emissions parameters to be measured, how they need to be aligned and corrected, the test validation process, and the procedure to determine the final indicators and metrics. Test teams often implement these rules in spreadsheets, one test type at a time. {{<accent>}}However, the result has to be traceable, repeatable, and readily adaptable upon regulatory modifications.{{</accent>}}
 
 ## Legislation analysis
 
-Before any code, the regulation has to be read as a specification. For each regulation and amendment we:
+Prior any technical implementation, the regulation has to be understood as a specification. For each regulation and amendment we:
 
-+ **Extract the calculation steps**: which quantities are needed, in which units, and in which order they are computed.
-+ **List the data checks**: which conditions make a measurement or a whole trip valid or invalid, and which ones only extend or limit the evaluation.
-+ **Identify the differences**: what changes between regions, vehicle types and versions of the same regulation, so that one evaluation can support all of them.
-+ **Write it down as rules**: the result is a set of tables and test cases that developers can implement and engineers can check against the regulation.
++ **Calculation steps**:  quantities and units of measurements, and calculation procedure.
++ **Data checks**: validation conditions for each test measurement or RDE trip, and their limitations.
++ **Variability and regional differences**: variability among regions, vehicle types and versions of the same regulation, to support adaptability.
++ **Test case definition**: which developers can implement and engineers can check against the regulation.
 
-## From sensor signals to results
+## Uniplot add-in
 
-The add-in follows the chain that the regulations describe:
+Uniplot Emission Computation add-in follows the following chain, as the regulations describes:
 
 + **Sensor data**: gas concentrations from the analysers, exhaust flow, vehicle and engine data, position and ambient conditions, each with its own sampling rate and delay.
-+ **Time alignment**: signals are synchronised, because an analyser sees the gas some seconds after the engine produced it.
-+ **Data checks**: analyser drift and plausibility checks, missing data, and the trip conditions set by the regulation.
-+ **Corrections**: conversion of dry to wet concentrations, and the other corrections the regulation requires.
-+ **Instantaneous and total emissions**: mass emission rates for each pollutant, then results per trip and per phase (urban, rural, motorway), using the evaluation method of each regulation.
-+ **Reports**: the results, the validity checks and the plots in a report that engineers can review and keep.
++ **Time alignment**: sensor data and raw signals are synchronised, to avoid spurious results.
++ **Data checks**: analyser drift and plausibility checks, missing data, and trip conditions set by the regulation.
++ **Corrections**: conversion of dry to wet concentrations, and additional regulatory corrections.
++ **Instantaneous and total emissions**: per-pollutant mass emission rates, results per trip and per phase (urban, rural, motorway), following pertinent evaluation methods as indicated on the regulation.
++ **Reports**: containing test results, validity checks and data plots.
 
-## Technical decisions that mattered
+## Technical decisions
 
-+ **Rules as data, not code.** The regulatory parameters (limits, phase boundaries, conditions) are kept in editable tables, so a new amendment is mostly a change of data, checked against test cases, rather than a new software release.
-+ **Every step visible.** Each intermediate channel is available in UniPlot, so an engineer can see exactly where a result comes from, and compare it with another tool.
-+ **One evaluation for several regulations.** The common chain is shared, and the differences between regions are isolated, which keeps updates for Euro 7, the EPA or China contained.
++ **Rules as data** The regulatory parameters (limits, phase boundaries, conditions) are kept in editable tables, so a new amendment is primarily a change of data, which can be checked against test cases, avoiding unnecessary software releases.
++ **Traceability.** Each intermediate channel is available in UniPlot, allowing engineers to see exactly where a result comes from, and compare it with other tools.
++ **One single process for several regulations.** A shared processing chain, introducing isolated differences among regions, reducing the impact of upcoming updates such as Euro 7, EPA or China self-contained.
 
-## Why it matters for sensors
+## Relevance to sensor development
 
-Emission evaluation is sensor data processing under strict rules: delays, drift, units, missing samples and corrections decide whether a result can be trusted. It is the same discipline we apply to [environmental sensor integration](/services/environmental-sensor-integration/), with the regulation as the reference.
+Vehicle emission evaluation relays on sensor data processing under severe rules: delays, drift, units, missing samples and corrections decide whether a result can be trusted, costing thousands of euros otherwise. The same strictness is applied to our [environmental sensor integration](/services/environmental-sensor-integration/) services.
 
 ## Contact us
 
