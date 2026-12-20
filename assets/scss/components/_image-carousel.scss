@@ -141,7 +141,7 @@
     flex: 0 0 auto;
     font-size: 0.95rem;
     font-weight: 600;
-    font-variant-numeric: tabular-nums;
+    font-variant-numeric: lining-nums tabular-nums;
     color: $secondary;
     @include media-breakpoint-down(sm) {
       display: none;

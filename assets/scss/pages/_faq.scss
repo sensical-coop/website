@@ -66,8 +66,9 @@
 .faq-num {
   flex-shrink: 0;
   width: 28px; // fixed so every question lines up, whatever the digits' widths
-  font-family: $font-family-sensical;
-  font-size: 1rem;
+  font-weight: 800;
+  font-size: 0.95rem;
+  font-variant-numeric: lining-nums tabular-nums;
   line-height: 1;
   color: $accent;
   border-bottom: 2px solid $accent;
@@ -85,7 +86,7 @@
   line-height: 1.35;
   color: $black;
   @include media-breakpoint-up(md) {
-    font-size: 1.35rem;
+    font-size: 1.2rem;
   }
 }
 
@@ -121,7 +122,7 @@
 
 .faq-answer {
   padding: 0 20px 24px;
-  font-size: 1.1rem;
+  font-size: 1.0625rem;
   line-height: 1.65;
   color: $body-text;
   max-width: 46rem;
@@ -158,8 +159,8 @@
     top: 100px;
   }
   .faq-aside__title {
-    font-family: $font-family-sensical;
-    font-size: 1.5rem;
+    font-weight: 700;
+    font-size: 1.35rem;
     line-height: 1.2;
     color: $black;
     margin-bottom: 12px;

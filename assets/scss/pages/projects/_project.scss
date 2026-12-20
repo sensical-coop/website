@@ -6,7 +6,7 @@
     border-bottom: 2px solid $black;
     overflow: hidden;
     @include media-breakpoint-up(md) {
-      margin: -40px -40px 32px;
+      margin: -32px -32px 28px;
     }
     img {
       display: block;
@@ -63,11 +63,9 @@
   }
 
   dt {
-    font-family: $font-family-sensical;
-    font-weight: normal;
-    font-size: 0.9rem;
-    color: $accent;
-    margin-bottom: 4px;
+    @include label-caps;
+    color: $secondary;
+    margin-bottom: 6px;
   }
 
   dd {
@@ -83,9 +81,10 @@
     }
   }
 
-  &__plus {
-    color: $accent;
-    margin: 0 8px;
+  &__sep {
+    color: rgba($black, 0.25);
+    font-weight: 400;
+    margin: 0 10px;
   }
 }
 
@@ -111,9 +110,9 @@
   }
 
   &__label {
-    font-family: $font-family-sensical;
-    font-size: 0.95rem;
-    color: $accent;
+    @include label-caps;
+    color: $secondary;
+    min-width: 3.5rem;
     margin-right: 4px;
   }
 
