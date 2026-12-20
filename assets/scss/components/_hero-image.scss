@@ -43,8 +43,9 @@
         width: 100%;
         padding: 0px;
       }
+      // Scales with the screen: 113px on a 1512px-wide MacBook, 144px at 1920px
       @include media-breakpoint-up(lg) {
-        font-size: 10rem;
+        font-size: clamp(6rem, 7.5vw, 10rem);
         width: 100%;
         padding: 0px;
       }
@@ -61,7 +62,7 @@
       font-family: $font-family-sans-serif;
       padding: 0px 30px;
       @include media-breakpoint-up(sm) {
-        font-size: 1.6rem;
+        font-size: 1.4rem;
         padding: 0px;
       }
     }
@@ -152,8 +153,8 @@
   padding-bottom: 48px;
   border-bottom: 2px solid $black;
   @include media-breakpoint-up(lg) {
-    padding-top: 60px + 140px;
-    padding-bottom: 72px;
+    padding-top: 60px + 100px;
+    padding-bottom: 56px;
   }
   .hero-text {
     display: flex;
@@ -170,8 +171,9 @@
       @include media-breakpoint-up(md) {
         font-size: clamp(2.5rem, 6.2vw, 3.75rem);
       }
+      // 64px on a 1512px-wide MacBook, up to 76px on large monitors
       @include media-breakpoint-up(lg) {
-        font-size: $h1-font-size * 2;
+        font-size: clamp(3rem, 4.2vw, 4.75rem);
       }
     }
   }
@@ -222,7 +224,7 @@
     margin: 24px 0 0;
     max-width: 40rem;
     @include media-breakpoint-up(lg) {
-      font-size: 1.5rem;
+      font-size: 1.3rem;
     }
   }
 }

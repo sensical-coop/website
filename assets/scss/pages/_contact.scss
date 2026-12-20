@@ -26,7 +26,7 @@
   text-underline-offset: 8px;
   overflow-wrap: anywhere;
   @include media-breakpoint-up(md) {
-    font-size: 2.6rem;
+    font-size: 2.2rem;
   }
   &:hover {
     color: $accent;

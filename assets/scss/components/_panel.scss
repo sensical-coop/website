@@ -32,8 +32,8 @@
   color: $black;
   margin-bottom: 32px;
   @include media-breakpoint-up(md) {
-    font-size: 4rem;
-    margin-bottom: 56px;
+    font-size: clamp(2.5rem, 3.4vw, 4rem);
+    margin-bottom: 48px;
   }
 }
 

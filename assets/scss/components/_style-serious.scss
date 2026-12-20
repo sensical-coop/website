@@ -7,13 +7,6 @@
 
 $serious-line: rgba($black, 0.12);
 $serious-surface: #f5f5f3;
-@mixin serious-caps {
-  font-family: $font-family-sans-serif;
-  font-weight: 600;
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
 
 html[data-style="serious"] {
   // Lifts become plain colour changes: no movement, no offset shadow
@@ -125,15 +118,10 @@ html[data-style="serious"] {
     border-top: 1px solid $serious-line;
   }
 
-  // Keyword pills on the black banners: thin outlines, no "+"
+  // Keyword pills on the black banners: thin outlines
   .banner-keywords li {
     border-width: 1px;
     border-color: rgba($white, 0.35);
-    font-weight: 500;
-    text-transform: none;
-    &::before {
-      content: none;
-    }
   }
 
   // Grid sections
@@ -167,11 +155,10 @@ html[data-style="serious"] {
     .work-card__meta {
       margin-bottom: 20px;
       &::before {
-        font-family: $font-family-sans-serif;
         font-weight: 600;
         font-size: 0.8rem;
         letter-spacing: 0.08em;
-        font-variant-numeric: tabular-nums;
+        font-variant-numeric: lining-nums tabular-nums;
         color: $secondary;
         border: 0;
         padding: 0;
@@ -180,7 +167,7 @@ html[data-style="serious"] {
 
     .work-card__title {
       font-weight: 600;
-      font-size: 1.6rem;
+      font-size: 1.45rem;
       letter-spacing: -0.015em;
       text-decoration: underline;
       text-decoration-color: transparent;
@@ -188,7 +175,7 @@ html[data-style="serious"] {
       text-underline-offset: 6px;
       transition: text-decoration-color 0.2s ease;
       @include media-breakpoint-up(lg) {
-        font-size: 1.85rem;
+        font-size: 1.6rem;
       }
     }
     &:hover .work-card__title,
@@ -198,19 +185,10 @@ html[data-style="serious"] {
 
     .work-card__labels {
       margin: 0 0 16px;
-      li {
-        @include serious-caps;
-        color: $secondary;
-        & + li::before {
-          content: "/";
-          color: rgba($black, 0.25);
-          margin: 0 10px;
-        }
-      }
     }
 
     .work-card__text {
-      font-size: 1.05rem;
+      font-size: 1rem;
       color: $secondary;
     }
 
@@ -278,11 +256,6 @@ html[data-style="serious"] {
 
   // Filter: quiet outlined pills, the active one black
   .project-filter {
-    &__label {
-      @include serious-caps;
-      color: $secondary;
-      min-width: 3.5rem;
-    }
     &__chip {
       border: 1px solid $serious-line;
       background: $white;
@@ -312,11 +285,6 @@ html[data-style="serious"] {
       box-shadow: none;
       padding: 16px 0;
     }
-    dt {
-      @include serious-caps;
-      color: $secondary;
-      margin-bottom: 6px;
-    }
     dd {
       font-weight: 500;
       a {
@@ -325,9 +293,6 @@ html[data-style="serious"] {
           text-decoration-color: $black;
         }
       }
-    }
-    &__plus {
-      color: $secondary;
     }
   }
 
@@ -338,7 +303,7 @@ html[data-style="serious"] {
     padding: 48px 0 0 !important;
     h2 {
       background: none !important;
-      @include serious-caps;
+      @include label-caps;
       font-size: 0.875rem;
       color: $secondary;
     }
@@ -616,11 +581,10 @@ html[data-style="serious"] {
     border-top: 1px solid $serious-line;
   }
   .faq-num {
-    font-family: $font-family-sans-serif;
     font-weight: 600;
     font-size: 0.8rem;
     letter-spacing: 0.08em;
-    font-variant-numeric: tabular-nums;
+    font-variant-numeric: lining-nums tabular-nums;
     color: $secondary;
     border: 0;
     margin-top: 6px;
@@ -650,7 +614,6 @@ html[data-style="serious"] {
     }
   }
   .faq-aside__title {
-    font-family: $font-family-sans-serif;
     font-weight: 600;
   }
 

@@ -1,4 +1,4 @@
-// "+ keyword" pills on the black page banners: same pill shape as the buttons and language switcher
+// Keyword pills on the black page banners: same pill shape as the buttons and language switcher
 .banner-keywords,
 .content .banner-keywords {
   display: flex;
@@ -12,23 +12,16 @@
     margin-top: 36px;
   }
   li {
+    @include label-caps;
     margin: 0;
-    border: 2px solid $white;
+    border: 1.5px solid rgba($white, 0.6);
     border-radius: $border-radius-pill;
-    padding: 5px 14px;
+    padding: 6px 14px;
     color: $white;
-    font-weight: 700;
-    font-size: 0.875rem;
     line-height: 1.2;
-    text-transform: lowercase;
     @include media-breakpoint-up(md) {
-      font-size: 0.95rem;
-      padding: 6px 16px;
-    }
-    &::before {
-      content: "+";
-      color: $accent;
-      margin-right: 6px;
+      font-size: 0.8rem;
+      padding: 7px 16px;
     }
     // Keep small screens light: first four only
     @include media-breakpoint-down(md) {

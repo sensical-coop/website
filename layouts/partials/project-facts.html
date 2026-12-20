@@ -16,7 +16,7 @@
   <div class="project-facts__item"><dt>{{ T "Partners" }}</dt><dd>{{ delimit . ", " }}</dd></div>
   {{- end }}
   {{- with $services }}
-  <div class="project-facts__item"><dt>{{ T "Services" }}</dt><dd>{{ range $i, $s := . }}{{ if $i }}<span class="project-facts__plus" aria-hidden="true">+</span>{{ end }}<a href="{{ $s.RelPermalink }}">{{ $s.Title }}</a>{{ end }}</dd></div>
+  <div class="project-facts__item"><dt>{{ T "Services" }}</dt><dd>{{ range $i, $s := . }}{{ if $i }}<span class="project-facts__sep" aria-hidden="true">/</span>{{ end }}<a href="{{ $s.RelPermalink }}">{{ $s.Title }}</a>{{ end }}</dd></div>
   {{- end }}
 </dl>
 {{- end }}
